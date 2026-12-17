@@ -1,12 +1,12 @@
-E-Commerce Sales & Customer Analysis (PostgreSQL)
+# E-Commerce Sales & Customer Analysis (PostgreSQL)
 
-Project Overview
+## 📌 Project Overview
 This project focuses on analyzing e-commerce sales performance, customer ordering behavior, product category revenue, payment trends, and delivery efficiency using **PostgreSQL**. The schema and analytical queries are written in SQL to answer practical business questions and support decision-making.
 
-Tech Stack & Database Schema
-- Database: PostgreSQL
-- Language: SQL
-- Tables Created (`DDL`):
+## 🛠 Tech Stack & Database Schema
+- **Database:** PostgreSQL
+- **Language:** SQL
+- **Tables Created (`DDL`):**
   - `customers` — Customer IDs, location (`customer_city`, `customer_state`), and postal prefixes
   - `orders` — Order status and lifecycle timestamps (`order_purchase_timestamp`, `order_delivered_customer_date`, etc.)
   - `order_items` — Line-item product, seller, `price`, and `freight_value`
@@ -14,12 +14,12 @@ Tech Stack & Database Schema
   - `sellers` — Seller IDs and location details
   - `payments` — Payment methods (`payment_type`), `payment_installments`, and `payment_value`
 
-Project Structure
-The sql script includes table definitions followed by 16 SQL queries grouped into four sections:
-1. Customer Analysis — Top customers by spend and AOV, inactive customers, top revenue cities, installment orders, state-wise order volume, and payment methods
-2. Sales & Revenue Analysis — Monthly order and revenue trends, second-highest payment value, and order value tiers (Low, Medium, High )
-3. Product & Seller Analysis — Top 3 sellers per state (DENSE_RANK()), top 10 revenue-generating product categories, and average delivery days by state
-4. Order Analysis — Order status percentage share, delivery speed classification (Fast, Medium, Slow), and item count per order
+## 📂 Project Structure
+The `.sql` script includes table definitions followed by **16 SQL queries** grouped into four sections:
+1. **Customer Analysis** — Top customers by spend and AOV, inactive customers, top revenue cities, installment orders, state-wise order volume, and payment methods
+2. **Sales & Revenue Analysis** — Monthly order and revenue trends, second-highest payment value, and order value tiers (`Low`, `Medium`, `High`)
+3. **Product & Seller Analysis** — Top 3 sellers per state (`DENSE_RANK()`), top 10 revenue-generating product categories, and average delivery days by state
+4. **Order Analysis** — Order status percentage share, delivery speed classification (`Fast`, `Medium`, `Slow`), and item count per order
 
 ## 📊 Key Findings
 - **Regional Performance:** **Sao Paulo** generated the highest city revenue (`2,203,373.09`), while **SP** led state-level order volume (`41,746` orders), followed by **RJ** (`12,852`) and **MG** (`11,635`).
